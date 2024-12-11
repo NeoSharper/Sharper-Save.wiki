@@ -1,0 +1,1 @@
+A classe SaveData é responsável por conter as informações de save, por padrão ela vem com alguns dados, mas pode ser modificada de acordo com suas necessidades.
