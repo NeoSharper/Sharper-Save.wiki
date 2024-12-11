@@ -1,0 +1,1 @@
+Welcome to the wiki! Here you can find how the save system works.
